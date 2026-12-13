@@ -38,8 +38,11 @@ AstrBot 群文件索引、查找与整理插件。当前公开版本：**0.8.0**
 - AstrBot 4.10.4 或更新版本
 - aiocqhttp 平台适配器
 - 找书和文件搜索无需额外 Python 依赖
+
 ## 参考
 
-写入流程中的 NapCat 文件句柄生命周期处理，参考了公开项目 [astrbot_plugin_GroupFS](https://github.com/Foolllll-J/astrbot_plugin_GroupFS) 的运行经验。本插件的实现和功能由本仓库维护；没有从该项目复制源文件。
+OneBot 客户端绑定方式及 NapCat 群文件接口参数参考了 [astrbot_plugin_GroupFS](https://github.com/Foolllll-J/astrbot_plugin_GroupFS)。
 
-本仓库暂未声明软件许可证。
+## 许可证
+
+本项目采用 [MIT License](LICENSE)，版权归 VesperaZephyr 所有。
